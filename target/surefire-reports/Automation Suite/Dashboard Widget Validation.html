@@ -1,0 +1,175 @@
+<html>
+<head>
+<title>TestNG:  Dashboard Widget Validation</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Dashboard Widget Validation</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>19/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Nov 26 11:10:53 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>42 seconds (42847 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.DashboardValidationTest.testDashboardLoadsSuccessfully()'><b>testDashboardLoadsSuccessfully</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify Dashboard page loads and title reads 'Dashboard'</td>
+<td></td>
+<td>1</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetVisibility()'><b>testWidgetVisibility</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each dashboard widget is visible<br>Parameters: Employee Distribution by Sub Unit</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetTitleText()'><b>testWidgetTitleText</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each widget title text is an exact match<br>Parameters: Employee Distribution by Sub Unit</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testQuickLaunchItemLabelsNotEmpty()'><b>testQuickLaunchItemLabelsNotEmpty</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify Quick Launch button labels can be read</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetVisibility()'><b>testWidgetVisibility</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each dashboard widget is visible<br>Parameters: Buzz Latest Posts</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testQuickLaunchSectionVisible()'><b>testQuickLaunchSectionVisible</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify Quick Launch section is visible with the correct heading</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetTitleText()'><b>testWidgetTitleText</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each widget title text is an exact match<br>Parameters: Quick Launch</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testCoreWidgetsVisible()'><b>testCoreWidgetsVisible</b><br>Test class: tests.DashboardValidationTest<br>Test method: Smoke – verify Time at Work, My Actions, Buzz, Employee Distribution visible</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetVisibility()'><b>testWidgetVisibility</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each dashboard widget is visible<br>Parameters: Time at Work</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testMinimumWidgetCount()'><b>testMinimumWidgetCount</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify at least 4 dashboard widgets are visible simultaneously</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetTitleText()'><b>testWidgetTitleText</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each widget title text is an exact match<br>Parameters: My Actions</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetVisibility()'><b>testWidgetVisibility</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each dashboard widget is visible<br>Parameters: Quick Launch</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetTitleText()'><b>testWidgetTitleText</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each widget title text is an exact match<br>Parameters: Employee Distribution by Location</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetVisibility()'><b>testWidgetVisibility</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each dashboard widget is visible<br>Parameters: My Actions</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetTitleText()'><b>testWidgetTitleText</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each widget title text is an exact match<br>Parameters: Time at Work</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testDashboardUrl()'><b>testDashboardUrl</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify the URL contains 'dashboard' after login</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetVisibility()'><b>testWidgetVisibility</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each dashboard widget is visible<br>Parameters: Employee Distribution by Location</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testQuickLaunchButtonsPresent()'><b>testQuickLaunchButtonsPresent</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify at least one Quick Launch button is present</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+<tr>
+<td title='tests.DashboardValidationTest.testWidgetTitleText()'><b>testWidgetTitleText</b><br>Test class: tests.DashboardValidationTest<br>Test method: Verify each widget title text is an exact match<br>Parameters: Buzz Latest Posts</td>
+<td></td>
+<td>0</td>
+<td>tests.DashboardValidationTest@1ca3b418</td></tr>
+</table><p>
+</body>
+</html>

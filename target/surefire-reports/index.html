@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Automation_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Automation_Suite" class="navigator-link ">
+                    <span>testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Automation_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">19 methods,   19 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Automation_Suite" class="hide-methods passed suite-Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-Automation_Suite -->
+                      <a href="#" panel-name="suite-Automation_Suite" class="show-methods passed suite-Automation_Suite"> (show)</a> <!-- show-methods passed suite-Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testCoreWidgetsVisible">testCoreWidgetsVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testDashboardLoadsSuccessfully">testDashboardLoadsSuccessfully</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testDashboardUrl">testDashboardUrl</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testMinimumWidgetCount">testMinimumWidgetCount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testQuickLaunchButtonsPresent">testQuickLaunchButtonsPresent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testQuickLaunchItemLabelsNotEmpty">testQuickLaunchItemLabelsNotEmpty</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testQuickLaunchSectionVisible">testQuickLaunchSectionVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetTitleText(Employee Distribution by Sub Unit)">testWidgetTitleText(Employee Distribution by Sub Unit)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetTitleText(Quick Launch)">testWidgetTitleText(Quick Launch)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetTitleText(My Actions)">testWidgetTitleText(My Actions)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetTitleText(Employee Distribution by Location)">testWidgetTitleText(Employee Distribution by Location)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetTitleText(Time at Work)">testWidgetTitleText(Time at Work)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetTitleText(Buzz Latest Posts)">testWidgetTitleText(Buzz Latest Posts)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetVisibility(Employee Distribution by Sub Unit)">testWidgetVisibility(Employee Distribution by Sub Unit)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetVisibility(Buzz Latest Posts)">testWidgetVisibility(Buzz Latest Posts)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetVisibility(Time at Work)">testWidgetVisibility(Time at Work)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetVisibility(Quick Launch)">testWidgetVisibility(Quick Launch)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetVisibility(My Actions)">testWidgetVisibility(My Actions)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Suite" title="tests.DashboardValidationTest" class="method navigator-link" hash-for-method="testWidgetVisibility(Employee Distribution by Location)">testWidgetVisibility(Employee Distribution by Location)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Automation_Suite" class="panel Automation_Suite">
+          <div class="suite-Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.DashboardValidationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCoreWidgetsVisible">
+                  </a> <!-- testCoreWidgetsVisible -->
+                  <span class="method-name">testCoreWidgetsVisible</span>
+                  <em>
+(Smoke – verify Time at Work, My Actions, Buzz, Employee Distribution visible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDashboardLoadsSuccessfully">
+                  </a> <!-- testDashboardLoadsSuccessfully -->
+                  <span class="method-name">testDashboardLoadsSuccessfully</span>
+                  <em>
+(Verify Dashboard page loads and title reads 'Dashboard')                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testDashboardUrl">
+                  </a> <!-- testDashboardUrl -->
+                  <span class="method-name">testDashboardUrl</span>
+                  <em>
+(Verify the URL contains 'dashboard' after login)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMinimumWidgetCount">
+                  </a> <!-- testMinimumWidgetCount -->
+                  <span class="method-name">testMinimumWidgetCount</span>
+                  <em>
+(Verify at least 4 dashboard widgets are visible simultaneously)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testQuickLaunchButtonsPresent">
+                  </a> <!-- testQuickLaunchButtonsPresent -->
+                  <span class="method-name">testQuickLaunchButtonsPresent</span>
+                  <em>
+(Verify at least one Quick Launch button is present)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testQuickLaunchItemLabelsNotEmpty">
+                  </a> <!-- testQuickLaunchItemLabelsNotEmpty -->
+                  <span class="method-name">testQuickLaunchItemLabelsNotEmpty</span>
+                  <em>
+(Verify Quick Launch button labels can be read)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testQuickLaunchSectionVisible">
+                  </a> <!-- testQuickLaunchSectionVisible -->
+                  <span class="method-name">testQuickLaunchSectionVisible</span>
+                  <em>
+(Verify Quick Launch section is visible with the correct heading)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetTitleText(Employee Distribution by Sub Unit)">
+                  </a> <!-- testWidgetTitleText(Employee Distribution by Sub Unit) -->
+                  <span class="method-name">testWidgetTitleText</span>
+                  <span class="parameters">(Employee Distribution by Sub Unit)</span>
+                  <em>
+(Verify each widget title text is an exact match)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetTitleText(Quick Launch)">
+                  </a> <!-- testWidgetTitleText(Quick Launch) -->
+                  <span class="method-name">testWidgetTitleText</span>
+                  <span class="parameters">(Quick Launch)</span>
+                  <em>
+(Verify each widget title text is an exact match)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetTitleText(My Actions)">
+                  </a> <!-- testWidgetTitleText(My Actions) -->
+                  <span class="method-name">testWidgetTitleText</span>
+                  <span class="parameters">(My Actions)</span>
+                  <em>
+(Verify each widget title text is an exact match)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetTitleText(Employee Distribution by Location)">
+                  </a> <!-- testWidgetTitleText(Employee Distribution by Location) -->
+                  <span class="method-name">testWidgetTitleText</span>
+                  <span class="parameters">(Employee Distribution by Location)</span>
+                  <em>
+(Verify each widget title text is an exact match)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetTitleText(Time at Work)">
+                  </a> <!-- testWidgetTitleText(Time at Work) -->
+                  <span class="method-name">testWidgetTitleText</span>
+                  <span class="parameters">(Time at Work)</span>
+                  <em>
+(Verify each widget title text is an exact match)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetTitleText(Buzz Latest Posts)">
+                  </a> <!-- testWidgetTitleText(Buzz Latest Posts) -->
+                  <span class="method-name">testWidgetTitleText</span>
+                  <span class="parameters">(Buzz Latest Posts)</span>
+                  <em>
+(Verify each widget title text is an exact match)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetVisibility(Employee Distribution by Sub Unit)">
+                  </a> <!-- testWidgetVisibility(Employee Distribution by Sub Unit) -->
+                  <span class="method-name">testWidgetVisibility</span>
+                  <span class="parameters">(Employee Distribution by Sub Unit)</span>
+                  <em>
+(Verify each dashboard widget is visible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetVisibility(Buzz Latest Posts)">
+                  </a> <!-- testWidgetVisibility(Buzz Latest Posts) -->
+                  <span class="method-name">testWidgetVisibility</span>
+                  <span class="parameters">(Buzz Latest Posts)</span>
+                  <em>
+(Verify each dashboard widget is visible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetVisibility(Time at Work)">
+                  </a> <!-- testWidgetVisibility(Time at Work) -->
+                  <span class="method-name">testWidgetVisibility</span>
+                  <span class="parameters">(Time at Work)</span>
+                  <em>
+(Verify each dashboard widget is visible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetVisibility(Quick Launch)">
+                  </a> <!-- testWidgetVisibility(Quick Launch) -->
+                  <span class="method-name">testWidgetVisibility</span>
+                  <span class="parameters">(Quick Launch)</span>
+                  <em>
+(Verify each dashboard widget is visible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetVisibility(My Actions)">
+                  </a> <!-- testWidgetVisibility(My Actions) -->
+                  <span class="method-name">testWidgetVisibility</span>
+                  <span class="parameters">(My Actions)</span>
+                  <em>
+(Verify each dashboard widget is visible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testWidgetVisibility(Employee Distribution by Location)">
+                  </a> <!-- testWidgetVisibility(Employee Distribution by Location) -->
+                  <span class="method-name">testWidgetVisibility</span>
+                  <span class="parameters">(Employee Distribution by Location)</span>
+                  <em>
+(Verify each dashboard widget is visible)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Suite-class-passed -->
+        </div> <!-- panel Automation_Suite -->
+        <div panel-name="test-xml-Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/Users/aayushkamble/Desktop/Starterkit/testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Automation Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;utils.ExtentReportListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Dashboard Widget Validation&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.DashboardValidationTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Dashboard Widget Validation --&gt;
+&lt;/suite&gt; &lt;!-- Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Dashboard Widget Validation (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Automation_Suite');
+function tableData_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(19);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testDashboardLoadsSuccessfully')
+data.setCell(0, 2, 'tests.DashboardValidationTest')
+data.setCell(0, 3, 1087);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testQuickLaunchButtonsPresent')
+data.setCell(1, 2, 'tests.DashboardValidationTest')
+data.setCell(1, 3, 548);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testMinimumWidgetCount')
+data.setCell(2, 2, 'tests.DashboardValidationTest')
+data.setCell(2, 3, 184);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testCoreWidgetsVisible')
+data.setCell(3, 2, 'tests.DashboardValidationTest')
+data.setCell(3, 3, 95);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testQuickLaunchItemLabelsNotEmpty')
+data.setCell(4, 2, 'tests.DashboardValidationTest')
+data.setCell(4, 3, 43);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testQuickLaunchSectionVisible')
+data.setCell(5, 2, 'tests.DashboardValidationTest')
+data.setCell(5, 3, 37);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testWidgetVisibility')
+data.setCell(6, 2, 'tests.DashboardValidationTest')
+data.setCell(6, 3, 37);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testWidgetVisibility')
+data.setCell(7, 2, 'tests.DashboardValidationTest')
+data.setCell(7, 3, 30);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testWidgetVisibility')
+data.setCell(8, 2, 'tests.DashboardValidationTest')
+data.setCell(8, 3, 26);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testWidgetVisibility')
+data.setCell(9, 2, 'tests.DashboardValidationTest')
+data.setCell(9, 3, 20);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testWidgetVisibility')
+data.setCell(10, 2, 'tests.DashboardValidationTest')
+data.setCell(10, 3, 20);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testWidgetTitleText')
+data.setCell(11, 2, 'tests.DashboardValidationTest')
+data.setCell(11, 3, 20);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testWidgetVisibility')
+data.setCell(12, 2, 'tests.DashboardValidationTest')
+data.setCell(12, 3, 19);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'testWidgetTitleText')
+data.setCell(13, 2, 'tests.DashboardValidationTest')
+data.setCell(13, 3, 18);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'testWidgetTitleText')
+data.setCell(14, 2, 'tests.DashboardValidationTest')
+data.setCell(14, 3, 17);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'testWidgetTitleText')
+data.setCell(15, 2, 'tests.DashboardValidationTest')
+data.setCell(15, 3, 16);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'testWidgetTitleText')
+data.setCell(16, 2, 'tests.DashboardValidationTest')
+data.setCell(16, 3, 15);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'testWidgetTitleText')
+data.setCell(17, 2, 'tests.DashboardValidationTest')
+data.setCell(17, 3, 15);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'testDashboardUrl')
+data.setCell(18, 2, 'tests.DashboardValidationTest')
+data.setCell(18, 3, 4);
+window.suiteTableData['Automation_Suite']= { tableData: data, tableDiv: 'times-div-Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 seconds</span>
+              <div id="times-div-Automation_Suite">
+              </div> <!-- times-div-Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">1 ignored method</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.DashboardValidationTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">testQuickLaunchItemVisibility</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.DashboardValidationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setupBrowser</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">11672 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDashboardLoadsSuccessfully</span>
+                <span class="method-start">12614 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">13704 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testDashboardUrl</span>
+                <span class="method-start">14627 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">14635 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetVisibility(Time at Work)</span>
+                <span class="method-start">15686 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">15712 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetVisibility(My Actions)</span>
+                <span class="method-start">17210 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">17230 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetVisibility(Quick Launch)</span>
+                <span class="method-start">18658 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">18689 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetVisibility(Buzz Latest Posts)</span>
+                <span class="method-start">19892 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">19912 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetVisibility(Employee Distribution by Sub Unit)</span>
+                <span class="method-start">21013 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">21033 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetVisibility(Employee Distribution by Location)</span>
+                <span class="method-start">23604 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">23643 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetTitleText(Time at Work)</span>
+                <span class="method-start">24791 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">24811 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetTitleText(My Actions)</span>
+                <span class="method-start">25888 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">25906 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetTitleText(Quick Launch)</span>
+                <span class="method-start">27402 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">27417 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetTitleText(Buzz Latest Posts)</span>
+                <span class="method-start">28426 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">28442 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetTitleText(Employee Distribution by Sub Unit)</span>
+                <span class="method-start">29984 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">30002 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testWidgetTitleText(Employee Distribution by Location)</span>
+                <span class="method-start">31525 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">31541 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testQuickLaunchSectionVisible</span>
+                <span class="method-start">33321 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">33359 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testQuickLaunchButtonsPresent</span>
+                <span class="method-start">35178 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">35728 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testQuickLaunchItemLabelsNotEmpty</span>
+                <span class="method-start">36840 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">36888 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMinimumWidgetCount</span>
+                <span class="method-start">38922 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">goToDashboard</span>
+                <span class="method-start">39108 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCoreWidgetsVisible</span>
+                <span class="method-start">40607 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">40725 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

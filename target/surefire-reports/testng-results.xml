@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="19" passed="19" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-26T11:10:53 IST" name="Automation Suite" finished-at="2026-11-26T11:11:36 IST" duration-ms="42847">
+    <groups>
+    </groups>
+    <test started-at="2026-11-26T11:10:53 IST" name="Dashboard Widget Validation" finished-at="2026-11-26T11:11:36 IST" duration-ms="42847">
+      <class name="tests.DashboardValidationTest">
+        <test-method is-config="true" signature="setupBrowser()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:10:53 IST" name="setupBrowser" finished-at="2026-11-26T11:11:04 IST" duration-ms="11658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupBrowser -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:04 IST" name="goToDashboard" finished-at="2026-11-26T11:11:05 IST" duration-ms="941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testDashboardLoadsSuccessfully()[pri:1, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:05 IST" name="testDashboardLoadsSuccessfully" description="Verify Dashboard page loads and title reads &#039;Dashboard&#039;" finished-at="2026-11-26T11:11:06 IST" duration-ms="1087" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardLoadsSuccessfully -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:06 IST" name="goToDashboard" finished-at="2026-11-26T11:11:07 IST" duration-ms="923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testDashboardUrl()[pri:2, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:07 IST" name="testDashboardUrl" description="Verify the URL contains &#039;dashboard&#039; after login" finished-at="2026-11-26T11:11:07 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardUrl -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:07 IST" name="goToDashboard" finished-at="2026-11-26T11:11:08 IST" duration-ms="1051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetVisibility(java.lang.String)[pri:3, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:08 IST" name="testWidgetVisibility" description="Verify each dashboard widget is visible" data-provider="widgetNames" finished-at="2026-11-26T11:11:08 IST" duration-ms="26" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Time at Work]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetVisibility -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:08 IST" name="goToDashboard" finished-at="2026-11-26T11:11:10 IST" duration-ms="1498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetVisibility(java.lang.String)[pri:3, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:10 IST" name="testWidgetVisibility" description="Verify each dashboard widget is visible" data-provider="widgetNames" finished-at="2026-11-26T11:11:10 IST" duration-ms="19" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[My Actions]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetVisibility -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:10 IST" name="goToDashboard" finished-at="2026-11-26T11:11:11 IST" duration-ms="1428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetVisibility(java.lang.String)[pri:3, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:11 IST" name="testWidgetVisibility" description="Verify each dashboard widget is visible" data-provider="widgetNames" finished-at="2026-11-26T11:11:11 IST" duration-ms="30" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Quick Launch]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetVisibility -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:11 IST" name="goToDashboard" finished-at="2026-11-26T11:11:13 IST" duration-ms="1203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetVisibility(java.lang.String)[pri:3, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:13 IST" name="testWidgetVisibility" description="Verify each dashboard widget is visible" data-provider="widgetNames" finished-at="2026-11-26T11:11:13 IST" duration-ms="20" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Buzz Latest Posts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetVisibility -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:13 IST" name="goToDashboard" finished-at="2026-11-26T11:11:14 IST" duration-ms="1101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetVisibility(java.lang.String)[pri:3, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:14 IST" name="testWidgetVisibility" description="Verify each dashboard widget is visible" data-provider="widgetNames" finished-at="2026-11-26T11:11:14 IST" duration-ms="20" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Employee Distribution by Sub Unit]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetVisibility -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:14 IST" name="goToDashboard" finished-at="2026-11-26T11:11:16 IST" duration-ms="2571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetVisibility(java.lang.String)[pri:3, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:16 IST" name="testWidgetVisibility" description="Verify each dashboard widget is visible" data-provider="widgetNames" finished-at="2026-11-26T11:11:16 IST" duration-ms="37" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Employee Distribution by Location]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetVisibility -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:16 IST" name="goToDashboard" finished-at="2026-11-26T11:11:18 IST" duration-ms="1148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetTitleText(java.lang.String)[pri:4, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:18 IST" name="testWidgetTitleText" description="Verify each widget title text is an exact match" data-provider="widgetNames" finished-at="2026-11-26T11:11:18 IST" duration-ms="20" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Time at Work]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetTitleText -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:18 IST" name="goToDashboard" finished-at="2026-11-26T11:11:19 IST" duration-ms="1077" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetTitleText(java.lang.String)[pri:4, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:19 IST" name="testWidgetTitleText" description="Verify each widget title text is an exact match" data-provider="widgetNames" finished-at="2026-11-26T11:11:19 IST" duration-ms="17" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[My Actions]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetTitleText -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:19 IST" name="goToDashboard" finished-at="2026-11-26T11:11:20 IST" duration-ms="1496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetTitleText(java.lang.String)[pri:4, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:20 IST" name="testWidgetTitleText" description="Verify each widget title text is an exact match" data-provider="widgetNames" finished-at="2026-11-26T11:11:20 IST" duration-ms="15" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Quick Launch]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetTitleText -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:20 IST" name="goToDashboard" finished-at="2026-11-26T11:11:21 IST" duration-ms="1009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetTitleText(java.lang.String)[pri:4, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:21 IST" name="testWidgetTitleText" description="Verify each widget title text is an exact match" data-provider="widgetNames" finished-at="2026-11-26T11:11:21 IST" duration-ms="16" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Buzz Latest Posts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetTitleText -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:21 IST" name="goToDashboard" finished-at="2026-11-26T11:11:23 IST" duration-ms="1542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetTitleText(java.lang.String)[pri:4, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:23 IST" name="testWidgetTitleText" description="Verify each widget title text is an exact match" data-provider="widgetNames" finished-at="2026-11-26T11:11:23 IST" duration-ms="18" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Employee Distribution by Sub Unit]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetTitleText -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:23 IST" name="goToDashboard" finished-at="2026-11-26T11:11:24 IST" duration-ms="1523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testWidgetTitleText(java.lang.String)[pri:4, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:24 IST" name="testWidgetTitleText" description="Verify each widget title text is an exact match" data-provider="widgetNames" finished-at="2026-11-26T11:11:24 IST" duration-ms="15" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Employee Distribution by Location]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWidgetTitleText -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:24 IST" name="goToDashboard" finished-at="2026-11-26T11:11:26 IST" duration-ms="1779" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testQuickLaunchSectionVisible()[pri:5, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:26 IST" name="testQuickLaunchSectionVisible" description="Verify Quick Launch section is visible with the correct heading" finished-at="2026-11-26T11:11:26 IST" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQuickLaunchSectionVisible -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:26 IST" name="goToDashboard" finished-at="2026-11-26T11:11:28 IST" duration-ms="1818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testQuickLaunchButtonsPresent()[pri:6, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:28 IST" name="testQuickLaunchButtonsPresent" description="Verify at least one Quick Launch button is present" finished-at="2026-11-26T11:11:28 IST" duration-ms="548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQuickLaunchButtonsPresent -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:28 IST" name="goToDashboard" finished-at="2026-11-26T11:11:30 IST" duration-ms="1111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testQuickLaunchItemLabelsNotEmpty()[pri:7, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:30 IST" name="testQuickLaunchItemLabelsNotEmpty" description="Verify Quick Launch button labels can be read" finished-at="2026-11-26T11:11:30 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQuickLaunchItemLabelsNotEmpty -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:30 IST" name="goToDashboard" finished-at="2026-11-26T11:11:32 IST" duration-ms="2034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testMinimumWidgetCount()[pri:9, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:32 IST" name="testMinimumWidgetCount" description="Verify at least 4 dashboard widgets are visible simultaneously" finished-at="2026-11-26T11:11:32 IST" duration-ms="184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMinimumWidgetCount -->
+        <test-method is-config="true" signature="goToDashboard()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:32 IST" name="goToDashboard" finished-at="2026-11-26T11:11:33 IST" duration-ms="1497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- goToDashboard -->
+        <test-method signature="testCoreWidgetsVisible()[pri:10, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:33 IST" name="testCoreWidgetsVisible" description="Smoke – verify Time at Work, My Actions, Buzz, Employee Distribution visible" finished-at="2026-11-26T11:11:33 IST" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCoreWidgetsVisible -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:tests.DashboardValidationTest@1ca3b418]" started-at="2026-11-26T11:11:33 IST" name="closeBrowser" finished-at="2026-11-26T11:11:36 IST" duration-ms="2113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- tests.DashboardValidationTest -->
+    </test> <!-- Dashboard Widget Validation -->
+  </suite> <!-- Automation Suite -->
+</testng-results>
